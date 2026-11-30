@@ -3612,6 +3612,18 @@ body:has(.pk) .game { padding-bottom: 90px; }
 .games-tip { display: none; }
 @media (hover: none) { .rail-nav { display: none; } }
 :root[data-theme="light"] .home-prefs .pref-btn, :root[data-theme="light"] .more-opts > summary, :root[data-theme="light"] .hostbar-more > summary, :root[data-theme="light"] .menu-legal .link { color: #5C554B; }
+/* Épuré, en jeu (30/11/2026) : le jeu prend l'écran */
+.party:has(.game) .topbar:has(.topbar-code[aria-label="Joueurs"]) { position: absolute; top: 0; right: 0; left: auto; width: auto; background: none; border: 0; -webkit-backdrop-filter: none; backdrop-filter: none; padding: 14px 12px 0 0; z-index: 30; }
+.party:has(.game) .topbar-code[aria-label="Joueurs"] { display: none; }
+.party:has(.game .game-head):has(.topbar-code[aria-label="Joueurs"]) .game-tools { margin-right: 52px; }
+.game .local-who { display: none; }
+.game span.chip { background: none; border: 0; padding: 0; border-radius: 0; font-weight: 600; font-size: .78rem; color: var(--poussiere); opacity: .85; }
+.game span.chip + span.chip::before { content: "·"; margin-right: 6px; opacity: .7; }
+.game .g96-top, .game .ose-top, .game .chips { gap: 6px; }
+body:has(.game) .toasts { top: auto; bottom: calc(16px + env(safe-area-inset-bottom)); }
+.g96-hidden { display: none; }
+.act-purple > .hint { display: none; }
+.game:has(.pa-secret) .pa-card.is-hidden, .game:has(.pa-secret) .pa > .av-who { display: none; }
 </style>
 </head>
 <body>
