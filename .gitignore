@@ -1,0 +1,10 @@
+# Fichiers locaux et secrets, jamais dans le dépôt
+.env
+.env.*
+.dev.vars
+.wrangler/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
