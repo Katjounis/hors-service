@@ -11,7 +11,7 @@ database_id = "A_REMPLIR_avec_l_identifiant_donne_par_npx_wrangler_d1_create"
 [vars]
 ORIGINES = "https://katjounis.github.io"
 EXPEDITEUR = "Hors Service <compte@A_REMPLIR>"
-MODE_ESSAI = "1"
+MODE_ESSAI = "0"  # "1" seulement pour tester le parcours avec une adresse @essai.test, jamais en production
 
 # ménage quotidien des codes, sessions et compteurs périmés (4 h 17 UTC)
 [triggers]

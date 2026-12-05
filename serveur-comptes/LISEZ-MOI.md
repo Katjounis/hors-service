@@ -55,7 +55,7 @@ vérifié chez le service choisi. Sans service, les vraies adresses reçoivent u
 
 `MODE_ESSAI = "1"` : pour les adresses en `@essai.test` seulement (domaine réservé, qui ne peut exister nulle part),
 le code s'affiche dans l'appli au lieu d'être envoyé. Les vraies adresses passent toujours par l'e-mail, même en mode essai.
-On peut donc essayer tout le parcours avant d'avoir choisi le service d'e-mails. Mettre `"0"` pour le couper.
+On peut donc essayer tout le parcours avant d'avoir choisi le service d'e-mails. En production il reste à `"0"` (sinon n'importe qui peut créer un compte sans vérification) ; les essais locaux (`test/`) gardent leur propre mode essai.
 
 ## Essais
 
